@@ -1,0 +1,59 @@
+{
+  "_comment": "Golden set for RAG evaluation (RAGAS). Expected answers derived from manifest + PDF inspection.",
+  "version": "0.2",
+  "tenant_id": "COMP-4821",
+  "company": "Northbridge Manufacturing LLC",
+  "questions": [
+    {
+      "id": "q001",
+      "period": "2025-01",
+      "employee_id": "E-1042",
+      "question": "What is the net pay for employee E-1042 in January 2025?",
+      "expected_answer": "USD 6,915.07",
+      "expected_value": 6915.07,
+      "expected_fields": ["net_pay"],
+      "source_document": "comp-4821_202501.pdf"
+    },
+    {
+      "id": "q002",
+      "period": "2025-01",
+      "employee_id": "E-1097",
+      "question": "What were the total taxes withheld for Marcus Bennett in January 2025?",
+      "expected_answer": "USD 2,423.38",
+      "expected_value": 2423.38,
+      "expected_fields": ["taxes"],
+      "source_document": "comp-4821_202501.pdf"
+    },
+    {
+      "id": "q003",
+      "period": "2025-01",
+      "employee_id": "E-1120",
+      "question": "What is the gross pay for Sophia Nguyen in January 2025?",
+      "expected_answer": "USD 7,625.00",
+      "expected_value": 7625.00,
+      "expected_fields": ["gross_pay"],
+      "source_document": "comp-4821_202501.pdf"
+    },
+    {
+      "id": "q004",
+      "period": "2025-01",
+      "employee_id": null,
+      "question": "What is the total net pay for all employees in the January 2025 payroll register?",
+      "expected_answer": "USD 23,091.78",
+      "expected_value": 23091.78,
+      "expected_fields": ["net_pay"],
+      "source_document": "comp-4821_202501.pdf"
+    },
+    {
+      "id": "q005",
+      "period": "2025-01",
+      "employee_id": "E-1178",
+      "question": "What document contains the payroll data for Ethan Brooks in January 2025?",
+      "expected_answer": "comp-4821_202501.pdf",
+      "expected_value": null,
+      "expected_fields": ["source_document"],
+      "source_document": "comp-4821_202501.pdf",
+      "notes": "tests evidence traceability"
+    }
+  ]
+}

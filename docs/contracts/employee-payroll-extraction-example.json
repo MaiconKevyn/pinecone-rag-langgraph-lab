@@ -1,0 +1,118 @@
+{
+  "document_context": {
+    "document_id": "doc-2025-03-northbridge-payroll-batch-01",
+    "tenant_id": "tenant-northbridge-dev",
+    "company_id": "northbridge-manufacturing-llc",
+    "company_name": "Northbridge Manufacturing LLC",
+    "source_uri": "s3://payroll-dev/paystubs/2025/03/batch-01.pdf",
+    "source_type": "pdf_text",
+    "payroll_period": "2025-03"
+  },
+  "employee_candidate": {
+    "employee_id": "EMP-1001",
+    "employee_name": "Olivia Carter",
+    "page_spans": [2, 3]
+  },
+  "header_fields": [
+    {
+      "field_name": "payment_date",
+      "raw_value": "2025-03-29",
+      "page_number": 2,
+      "bbox": [110.0, 120.0, 240.0, 140.0],
+      "source_text": "Payment Date: 2025-03-29"
+    },
+    {
+      "field_name": "department",
+      "raw_value": "Operations",
+      "page_number": 2,
+      "bbox": [100.0, 165.0, 260.0, 186.0],
+      "source_text": "Department: Operations"
+    }
+  ],
+  "tabular_sections": [
+    {
+      "section_name": "earnings",
+      "rows": [
+        {
+          "raw_label": "Regular Pay",
+          "raw_code": "REG",
+          "raw_amount": "4200.00",
+          "raw_rate": "35.00",
+          "raw_quantity": "120.00",
+          "page_number": 2,
+          "bbox": [90.0, 300.0, 510.0, 325.0],
+          "source_text": "REG Regular Pay 120.00 35.00 4200.00"
+        },
+        {
+          "raw_label": "Overtime",
+          "raw_code": "OT",
+          "raw_amount": "650.00",
+          "raw_rate": "54.17",
+          "raw_quantity": "12.00",
+          "page_number": 2,
+          "bbox": [90.0, 326.0, 510.0, 349.0],
+          "source_text": "OT Overtime 12.00 54.17 650.00"
+        }
+      ]
+    },
+    {
+      "section_name": "deductions",
+      "rows": [
+        {
+          "raw_label": "Medical Plan",
+          "raw_code": "MED",
+          "raw_amount": "145.79",
+          "page_number": 3,
+          "bbox": [92.0, 411.0, 510.0, 435.0],
+          "source_text": "MED Medical Plan 145.79"
+        }
+      ]
+    },
+    {
+      "section_name": "taxes",
+      "rows": [
+        {
+          "raw_label": "Federal Income Tax",
+          "raw_code": "FIT",
+          "raw_amount": "712.00",
+          "page_number": 3,
+          "bbox": [91.0, 445.0, 510.0, 470.0],
+          "source_text": "FIT Federal Income Tax 712.00"
+        },
+        {
+          "raw_label": "Social Security",
+          "raw_code": "SS",
+          "raw_amount": "300.00",
+          "page_number": 3,
+          "bbox": [91.0, 471.0, 510.0, 495.0],
+          "source_text": "SS Social Security 300.00"
+        },
+        {
+          "raw_label": "Medicare",
+          "raw_code": "MEDI",
+          "raw_amount": "108.00",
+          "page_number": 3,
+          "bbox": [91.0, 496.0, 510.0, 520.0],
+          "source_text": "MEDI Medicare 108.00"
+        }
+      ]
+    }
+  ],
+  "totals_candidates": [
+    {
+      "field_name": "gross_pay",
+      "raw_value": "4850.00",
+      "page_number": 3,
+      "bbox": [410.0, 680.0, 540.0, 705.0],
+      "source_text": "Gross Pay 4,850.00"
+    },
+    {
+      "field_name": "net_pay",
+      "raw_value": "3584.21",
+      "page_number": 3,
+      "bbox": [410.0, 735.0, 540.0, 760.0],
+      "source_text": "Net Pay 3,584.21"
+    }
+  ],
+  "parser_warnings": []
+}

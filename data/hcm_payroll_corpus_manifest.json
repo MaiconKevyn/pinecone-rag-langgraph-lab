@@ -1,0 +1,44 @@
+[
+  {
+    "file": "data/hcm_payroll_corpus/comp-4821_202501.pdf",
+    "company_id": "COMP-4821",
+    "company_name": "Northbridge Manufacturing LLC",
+    "period": "2025-01",
+    "pay_date": "2025-01-31",
+    "pay_group": "US-MONTHLY-01",
+    "employee_count": 4,
+    "total_gross": 33725.0,
+    "total_tax": 9398.22,
+    "total_deductions": 10633.22,
+    "total_net": 23091.78,
+    "currency": "USD"
+  },
+  {
+    "file": "data/hcm_payroll_corpus/comp-4821_202502.pdf",
+    "company_id": "COMP-4821",
+    "company_name": "Northbridge Manufacturing LLC",
+    "period": "2025-02",
+    "pay_date": "2025-02-28",
+    "pay_group": "US-MONTHLY-02",
+    "employee_count": 4,
+    "total_gross": 34150.0,
+    "total_tax": 9525.13,
+    "total_deductions": 10760.13,
+    "total_net": 23389.87,
+    "currency": "USD"
+  },
+  {
+    "file": "data/hcm_payroll_corpus/comp-4821_202503.pdf",
+    "company_id": "COMP-4821",
+    "company_name": "Northbridge Manufacturing LLC",
+    "period": "2025-03",
+    "pay_date": "2025-03-31",
+    "pay_group": "US-MONTHLY-03",
+    "employee_count": 4,
+    "total_gross": 34625.0,
+    "total_tax": 9651.81,
+    "total_deductions": 10886.81,
+    "total_net": 23738.19,
+    "currency": "USD"
+  }
+]
